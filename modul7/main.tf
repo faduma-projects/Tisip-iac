@@ -8,7 +8,7 @@ terraform {
     }
   }
 
-  backend "azurerm" {}
+backend "azurerm" {}
 }
 provider "azurerm" {
   features {}
@@ -22,7 +22,7 @@ resource "azurerm_resource_group" "rg" {
   tags = {
     student = var.student_id
     course  = "iac"
-    
+
   }
 }
 
@@ -33,4 +33,4 @@ module "network" {
   location            = azurerm_resource_group.rg.location
   resource_group_name = azurerm_resource_group.rg.name
 }
- 
+
