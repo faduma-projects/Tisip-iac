@@ -18,6 +18,9 @@ defaults:
   run:
     working-directory: modul7
 
+concurrency:
+  group: terraform-modul7-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
