@@ -3,7 +3,7 @@ name: deploy-modul8
 on:
   push:
     tags:
-      - 'modul8-v*'
+      - "modul8-v*"
 
 concurrency:
   group: deploy-modul8-dev
@@ -25,7 +25,7 @@ jobs:
       - run: terraform init -backend=false
       - run: terraform validate
 
-    deploy-dev:
+  deploy-dev:
     needs: build
     runs-on: ubuntu-latest
     environment: dev
