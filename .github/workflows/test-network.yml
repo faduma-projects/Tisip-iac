@@ -1,4 +1,4 @@
-ame: test-network
+name: test-network
 
 on:
   pull_request:
