@@ -19,5 +19,5 @@ variable "resource_group_name" {
 variable "ssh_source_prefix" {
   type        = string
   description = "Tillatt kilde for SSH-trafikk."
-  default     = "*"
+  default     = "VirtualNetwork"
 }
